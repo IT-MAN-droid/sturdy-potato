@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-dark: #4338ca;
+      --bg: #f8fafc;
+      --text: #0f172a;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: black;
+      color: white;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background:blue;
+      position: sticky;
+      top: 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    header nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+    }
+
+    header nav a:hover {
+      color: red;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    h1 span {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      border-radius: 0.5rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid #cbd5e1;
+      background: white;
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      background: #f1f5f9;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 1rem;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: gray;
+      padding: 1.2rem;
+      border-radius: 0.8rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 0.5rem;
+      font-family: inherit;
+    }
+
+    form input:focus, form textarea:focus {
+      border-color: var(--primary);
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(79,70,229,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: blue;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: white;
+    }
+
+    footer a:hover {
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Chiseso Fredrick</div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>Hi — I’m <span>Chiseso Fredrick</span>.</h1>
+        <p>I build clean, accessible web applications customized according to the users requrements. I’m currently open to new projects and collaborations.</p>
+        <div style="margin-top:1rem;">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      <div>
+        <img src="img/Fred.jpg" alt="Profile">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I’m a web developer with experience building full-stack applications. I love writing clean code, improving performance, and designing accessible interfaces. I like coding with python as it is a wide and diverse programming language</p>
+      <div class="cards">
+        <div class="card"><h3>Languages</h3><p>JavaScript, css, Python, Java and html</p></div>
+        <div class="card"><h3>Frameworks</h3><p>React, Node.js</p></div>
+        <div class="card"><h3>Databases</h3><p>Postgres, MongoDB</p></div>
+        <div class="card"><h3>Design</h3><p>Figma, Prototyping</p></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Project One</h3>
+          <p>A mobile application created to make communication among university students easier within compus.</p>
+          <a href="#">View project →</a>
+        </div>
+        <div class="card">
+          <h3>Project Two</h3>
+          <p>A website designed to help students manage their finances.</p>
+          <a href="#">View project →</a>
+        </div>
+        <div class="card">
+          <h3>Project Three</h3>
+          <p>A website helping students sell things among themselves.</p>
+          <a href="#">View project →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to work together or have an idea you'd like share contact me below.</p>
+      <form>
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Subject">
+        <textarea placeholder="Message" rows="6" required></textarea>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <script>document.write(new Date().getFullYear())</script>Chiseso Fredrick</p>
+    <p>
+      <a href="#">Privacy</a
+      <a href="#">GitHub</a>
+    </p>
+  </footer>
+</body>
+</html>
